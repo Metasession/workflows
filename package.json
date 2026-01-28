@@ -17,8 +17,8 @@
   "license": "MIT",
   "type": "module",
   "bin": {
-    "workflow": "./bin/cli.js",
-    "metasession-workflow": "./bin/cli.js"
+    "workflow": "bin/cli.js",
+    "metasession-workflow": "bin/cli.js"
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",

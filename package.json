@@ -1,0 +1,64 @@
+{
+  "name": "@metasession/workflows",
+  "version": "1.0.0",
+  "description": "Engineering workflows for AI coding assistants (Windsurf, Claude Code, Cursor, VS Code + Copilot)",
+  "keywords": [
+    "workflows",
+    "windsurf",
+    "claude-code",
+    "cursor",
+    "vscode",
+    "copilot",
+    "ai-assistant",
+    "engineering",
+    "devops"
+  ],
+  "author": "Metasession",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "workflow": "./bin/cli.js",
+    "metasession-workflow": "./bin/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "bin",
+    "dist",
+    "workflows"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts src/cli.ts --format esm --dts --clean",
+    "dev": "tsup src/index.ts --format esm --dts --watch",
+    "lint": "eslint src --ext .ts",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "fs-extra": "^11.2.0",
+    "inquirer": "^9.2.23",
+    "ora": "^8.0.1"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/inquirer": "^9.0.9",
+    "@types/node": "^20.11.0",
+    "tsup": "^8.0.1",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/metasession/workflows.git"
+  }
+}
